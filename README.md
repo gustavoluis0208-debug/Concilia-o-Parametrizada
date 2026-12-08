@@ -1,1 +1,0 @@
-# Concilia-o-Parametrizada
